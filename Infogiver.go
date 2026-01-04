@@ -78,8 +78,11 @@ func main() {
 		}
 		// ===============
 		fmt.Printf("Close?: \n")
+
 		var closeApp string
-		if closeApp == "Yes" || closeApp == "yes" {
+		fmt.Scan(&closeApp)
+
+		if closeApp == "yes" || closeApp == "Yes" {
 			break
 		} else {
 			fmt.Printf("Write game`s name or close to exit \n")
